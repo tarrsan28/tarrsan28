@@ -1,16 +1,19 @@
-## Hi there 👋
+**Tarrsan A**
 
-<!--
-**tarrsan28/tarrsan28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Integrated M.Tech in Software Engineering (5-Year Program) at Vellore Institute of Technology (VIT), Vellore.
+Building a foundation in backend APIs, cloud infrastructure, and DevOps workflows from the ground up.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am software engineering student focused on learning how backend systems are built, tested, packaged, and deployed. Rather than rushing ahead, I am working step by step through core programming, version control, containerization, automation, and cloud fundamentals.
+
+Areas of Focus & Learning
+
+• Backend & Programming: Java, REST APIs
+• Version Control & CI/CD: Git, GitHub, Jenkins
+• Containers & Orchestration: Docker, Kubernetes
+• Cloud & Infrastructure as Code: AWS, Microsoft Azure, Terraform
+
+Connect
+• GitHub: github.com/tarrsan28
+• Email: tarrsan28@gmail.com
